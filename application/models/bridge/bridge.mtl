@@ -1,0 +1,32 @@
+# Blender 4.5.4 LTS MTL File: 'Hanging Castle.blend'
+# www.blender.org
+
+newmtl Tree
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.196133
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd WoodPlanksFloors0037_1_350.jpg
+
+newmtl Tree_Bark.001
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd tree_bark_32_color.jpg
+map_Pr tree_bark_32_roughness.jpg

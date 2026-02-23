@@ -1,0 +1,19 @@
+# Blender 4.5.4 LTS MTL File: 'Hanging Castle.blend'
+# www.blender.org
+
+newmtl Stone
+Ks 0.200000 0.200000 0.200000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd stone-9_diffuse.jpg
+map_Pr stone-9_smooth.jpg
+map_Bump -bm 1.000000 stone-9_normal.jpg
+

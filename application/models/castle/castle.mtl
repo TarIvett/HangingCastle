@@ -1,0 +1,88 @@
+# Blender 4.5.4 LTS MTL File: 'Hanging Castle.blend'
+# www.blender.org
+
+newmtl Castle_Structures.001
+Kd 0.800000 0.800000 0.800000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+Pr 0.500000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Pm Castle_Structures_Metallic.png
+map_Pr Castle_Structures_Roughness.png
+map_Ks Castle_Structures_Specular.png
+map_Kd Castle_Structures_BaseColor.png
+map_Ka Castle_Structures_Ambient_Occlusion.png
+map_Bump -bm 1.0 Castle_Structures_Normal.png
+
+newmtl Rock.004
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Pr Rock_Roughness.jpg
+map_Kd Rock-cold_Albedo.jpg
+map_Ka Rock_AO.jpg
+map_Bump -bm 1.000000 Rock_Normal-s.jpg
+
+newmtl Tree
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.196133
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd WoodPlanksFloors0037_1_350.jpg
+
+newmtl Tree_Bark.001
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd tree_bark_32_color.jpg
+map_Pr tree_bark_32_roughness.jpg
+
+newmtl tripo_mat_a0b3f4cd
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+Pr 0.500000
+Pm 0.000000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd Knight_0.002.jpg
+map_Bump -bm 1.000000 Knight_2.002.png
+map_Pr Knight_1.002.png
+map_Pm Knight_1.002.png
